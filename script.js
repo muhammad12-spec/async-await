@@ -14,3 +14,8 @@ let getProduct = async() => {
     }
 }   
 getProduct();
+console.log("khan");
+
+setTimeout(() => {
+    console.log("setTimeout");
+}, 2000);
